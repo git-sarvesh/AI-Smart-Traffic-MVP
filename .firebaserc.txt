@@ -1,0 +1,5 @@
+{
+  "projects": {
+    "default": "smart-traffic-mvp-2026"
+  }
+}
